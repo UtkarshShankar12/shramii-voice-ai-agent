@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17.6
+    environment:
+      POSTGRES_USER: repair
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?set PG_PASSWORD}
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+  mongo:
+    image: mongo:8.0.12
+    ports: ["127.0.0.1:57017:27017"]
+    volumes: ["documents:/data/db"]
+volumes:
+  pg:
+  documents:

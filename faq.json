@@ -1,0 +1,6 @@
+[
+ {"id":"prices/inspection","terms":["inspection fee","visit charge","visit fee","inspection charge","जांच शुल्क","जाँच शुल्क"],"text":"The inspection fee is INR 299. Repairs and parts are separate."},
+ {"id":"prices/cleaning","terms":["ac cleaning price","ac cleaning cost","ac cleaning charge","एसी सफाई"],"text":"Standard split AC cleaning costs INR 599, excluding parts."},
+ {"id":"faq/hours","terms":["working hours","opening hours","service hours","कब खुलते"],"text":"Visits start at 09:00, 11:00, 14:00 or 16:00 IST."},
+ {"id":"faq/payment","terms":["payment methods","pay by upi","upi accepted","भुगतान कैसे"],"text":"You can pay by UPI or cash after service."}
+]

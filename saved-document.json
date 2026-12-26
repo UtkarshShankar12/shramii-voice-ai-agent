@@ -1,0 +1,29 @@
+{
+  "_id": "ae867cde-faf2-44a4-a661-189cb6158cf6",
+  "mode": "offline",
+  "path": [
+    "calling",
+    "detail",
+    "handoff",
+    "save"
+  ],
+  "reply": "Burning smell from the appliance",
+  "route": "end",
+  "visit": 6,
+  "prompt": "What is the appliance problem, nearby landmark and preferred start (09:00, 11:00, 14:00 or 16:00 IST)?",
+  "reason": "Urgent safety concern",
+  "status": "human",
+  "details": {
+    "intent": "details",
+    "urgency": "urgent",
+    "landmark": null,
+    "visit_id": 6,
+    "ambiguity": false,
+    "customer_id": 6,
+    "handoff_reason": "Urgent safety concern",
+    "requested_slot": null,
+    "appliance_issue": "Burning smell from the appliance"
+  },
+  "message": "Please stop using the appliance and stay clear. Urgent human review requested.",
+  "at": "2026-12-26T19:35:06.937116+05:30"
+}
